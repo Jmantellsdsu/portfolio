@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Claire Kuo - Welcome to My Webpage!</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="responsive.css" rel="stylesheet">
+    <link href="script.js" rel="stylesheet">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+          rel="stylesheet">
+          <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+</head>
+<body>
+
+<!-- Main Navigation -->
+<header class="header">
+    <div><img alt="logo" class="logo" src="images/Logo.png"></div>
+</header>
+
+<div class="menu" id="menuButton" onclick="myMenu()"></div>
+<div class="mobile-menu-popout" id="mymenu">
+    <ul class="mobile-nav-links">
+        <li><a class="main-nav-links" onclick="myMenuLinks()" href="#header">Home</a></li>
+        <li><a class="main-nav-links" onclick="myMenuLinks()" href="#about">About</a></li>
+        <li><a class="main-nav-links" onclick="myMenuLinks()" href="#experience">Experience</a></li>
+        <li><a class="main-nav-links" onclick="myMenuLinks()" href="#portfolio">Portfolio</a></li>
+        <li><a class="main-nav-links" onclick="myMenuLinks()" href="#faqs">FAQs</a></li>
+        <li><a class="main-nav-links" onclick="myMenuLinks()" href="#contact">Contact</a></li>
+    </ul>
+    <div class="dark-mode">
+        <div class="dark-mode-title"><h4>Dark mode</h4></div>
+        <div class="LMbutton" id="lmbutton" onclick="lmButton()"></div>
+    </div>
+</div>
+<!-- Main Header -->
+<section class="header" id="header">
+    <figure><div><img alt="Welcome" class="welcome" src="images/Portfolio_Welcome.png"/></div>
+    <div class="subheading"><h2>to my collage of creativity!</h2></div>
+</figure>
+<div class="sticker" id="sticker-star"></div>
+<div class="sticker" id ="sticker-butterfly"></div>
+<div class="sticker" id="sticker-cherry"></div>
+<div class="sticker" id="sticker-rainbow"></div>
+<div class="sticker" id="sticker-bow"></div>
+<div class="sticker" id="sticker-flower"></div>
+</section>
+<!-- About Section -->
+<section id="about">
+    <div class="container">
+        <div class="row">
+            <div><img alt="About" class="image" src="images/Portfolio_About.png"/></div>
+            <div class="aboutme">
+                <div class="aboutme-header"><h3>Hi! My name is Claire Kuo.</h3></div>
+                <div class="aboutme-paragraph"><p>I am an User Interface and Graphic Designer with experience in the
+                    field of graphic design, marketing
+                    communications, and was previously a UI intern at BOX Digital Ltd. in Taiwan. I am currently a
+                    student at San Diego State University with a Graphic Design major and a minor in marketing and
+                    Honors minor in Interdisciplinary Studies graduating in 2025. My innovative mindset stems from my
+                    experience in working with different collaborative and professional environments and I continuously
+                    look for spaces to expand my skill set and utilize my unique approach to collage research and visual
+                    design.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="experience">
+    <div class="container">
+        <div><img alt="Experience" class="image" src="images/Portfolio_Experience.png"/></div>
+        <div class="subheading"><h2>Postcards of my experiences and skillset. Click to flip through!</h2></div>
+        <div class="experience-card-column" >
+            <div class="experience-card-front">
+                <div class="experience-card-content">
+                    <div class="experience-card-date-location">
+                        <div class="date">Feburary, 2024-Present</div>
+                        <div class="location">San Diego, CA</div>
+                    </div>
+                    <div class="experience-card-title">
+                        <h4>Project BIONET</h4>
+                        <p1>UI intern</p1>
+                    </div>
+                    <div class="experience-card-description">
+                        <ul>
+                            <li>Participated in a team of 4 designers, and 18 members through weekly progress, road map, and general meetings. </li>
+                            <li>Design and conceptualize user interface for desktop-based game that aligns with company’s visual identity</li>
+                            <li>Currently organizing product research through collaboration and wireframes.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="experience-card-front">
+                <div class="experience-card-content">
+                    <div class="experience-card-date-location">
+                        <div class="date">March, 2022- June,2023</div>
+                        <div class="location">San Diego, CA</div>
+                    </div>
+                    <div class="experience-card-title">
+                        <h4>BOX Digital LLC.</h4>
+                        <p1>UI intern</p1>
+                    </div>
+                    <div class="experience-card-description">
+                        <ul>
+                            <li>Collaborated with team members and supervisors in weekly team meetings to strategize problem solving methods.</li>
+                            <li>Researchedand developed problem solving application and backend database website.</li>
+                            <li>Developed resilient strategies to surpass cultural foreign barriers.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="experience-card-front">
+                <div class="experience-card-content">
+                    <div class="experience-card-date-location">
+                        <div class="date">April, 2022- June,2023</div>
+                        <div class="location">San Diego, CA</div>
+                    </div>
+                    <div class="experience-card-title">
+                        <h4>SDSU APSA</h4>
+                        <p1>Executive Board Member</p1>
+                    </div>
+                    <div class="experience-card-description">
+                        <ul>
+                            <li>Collaborated with an executive team to execute impactful events, general body meetings, and auxiliaries.</li>
+                            <li>Created corresponding visual graphics for events significantly increasing engagement metrics by 23%.</li>
+                            <li>Experience in participating and planning marketing strategies for small and large-scale events.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="centered-button-div"><a class="button-secondary" target="_blank" href="https://cdn.discordapp.com/attachments/703800324523032606/1236913926483083334/Claire_Kuo-Resume_2024.pdf?ex=6639bd5c&is=66386bdc&hm=7391818fd9befdee646b405edb6884db026c47365cd9ebcda1e0f9a118e0c465&">Download Resume</a></div>
+
+</section>
+
+<!-- Gallery Section -->
+<section id="portfolio">
+    <div class="container">
+        <div><img alt="Portfolio" class="image" src="images/Portfolio_Portfolio.png"/></div>
+        <div class="subheading"><h2>Here is my collection of all my work, hope you enjoy. Have any questions or want to
+            connect? contact me below!</h2></div>
+        <div class="portfolio-gallery">
+            <div class="portfolio-row">
+                <div class="portfolio-container">
+                    <div class="portfolio-date-location"><h4>Feb. 2024</h4><h4>San Diego, CA</h4></div>
+                    <div><img alt="High School Conference Poster" class="mockup"
+                              src="images/APSASDSU_HSC_Postermockup.png"/></div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-title"><h4>High School Conference Poster Design</h4></div>
+                        <div class="portfolio-description">
+                            <p2>I designed captivating visuals for a high school conference event hosted by APSA, centered around the theme 'Ready Player One.' My task was to create an eye-catching Instagram post and poster that would resonate with high school students.
+                            </p2>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-container">
+                    <div class="portfolio-date-location"><h4>May 2023</h4><h4>San Diego, CA</h4></div>
+                    <div><img alt="penguin book cover" class="mockup" src="images/bookcoverfinal_mockup.PNG"/></div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-title"><h4>Famous Couple Peguin book design</h4></div>
+                        <div class="portfolio-description">
+                            <p2>I created a book cover adhering to the iconic Penguin Classic layout, featuring the famous couple Sophie and Howl. The design uniquely captures their essence through a thematic motif, showcasing my ability to blend classic aesthetics with modern creativity.
+                            </p2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-row">
+                <div class="portfolio-container">
+                    <div class="portfolio-date-location"><h4>June 2023</h4><h4>Taiwan</h4></div>
+                    <div><img alt="Mailroom Software UI Design" class="mockup" src="images/Mailroom Mockup.png"/></div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-title"><h4>Mailroom Backend UI design</h4></div>
+                        <div class="portfolio-description">
+                            <p2>I designed a backend desktop UI for mailroom management at a monastery in Taiwan, developing an app and backend database. The project enabled efficient management of incoming mail and streamlined package notifications for residents.
+                            </p2>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-container">
+                    <div class="portfolio-date-location"><h4>March 2024</h4><h4>San Diego, CA</h4></div>
+                    <div><img alt="Shopping Bag" class="mockup" src="images/Shopping_Bag_Mockup_guide.png"/></div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-title"><h4>Escape Room Packaging Design</h4></div>
+                        <div class="portfolio-description">
+                            <p2>I was tasked to design a comprehensive branding package for an escape room, featuring a captivating logo,a sleek business card design, an engaging email template for customer communications, and a stylish branded bag for promotional purposes.
+                            </p2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-row">
+                <div class="portfolio-container">
+                    <div class="portfolio-date-location"><h4>March 2024</h4><h4>San Diego.CA</h4></div>
+                    <div><img alt="Icon for Awareness" class="mockup"
+                              src="images/ClaireKuo_IconforAwarenessMockup.jpg"/></div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-title"><h4>Campaign for Awareness Poster Design</h4></div>
+                        <div class="portfolio-description">
+                            <p2> I was tasked to design a comprehensive Campaign for Awareness poster for the CSU strike advocating for fair wages for teachers and staff, featuring a unique symbol that captured the cause's essence. Additionally, created a striking poster, engaging Instagram reel, and a captivating app icon to amplify the campaign's reach and impact.
+                            </p2>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-container">
+                    <div class="portfolio-date-location"><h4>Feb. 2022</h4><h4>San Diego, CA</h4></div>
+                    <div><img alt="Typography Fundamentals Book" class="mockup" src="images/Square_Book_Mockup.png"/>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-title"><h4>Bamboozled T-Shirt Design</h4></div>
+                        <div class="portfolio-description">
+                            <p2>I entered a competition to create a design for APSA to captures the essence and aestehtic of the club.
+                            </p2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-row">
+                <div class="portfolio-container">
+                    <div class="portfolio-date-location"><h4>Feb. 2022</h4><h4>San Diego, CA</h4></div>
+                    <div><img alt="Bamboozled T-Shirt" class="mockup" src="images/T-Shirt mockup.png"/></div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-title"><h4> Type Fundamentals Book</h4></div>
+                        <div class="portfolio-description">
+                            <p2>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ac orci nec velit
+                                sagittis euismod quis non purus. Aliquam vel volutpat enim. Nulla sollicitudin ligula ac
+                                gravida finibus. Vestibulum enim metus, consequat sit amet maximus at, convallis posuere
+                                enim.
+                            </p2>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-container">
+                    <div class="portfolio-date-location"><h4>Date</h4><h4>Location</h4></div>
+                    <div><img alt="Skolos & Wedell" class="mockup" src="images/Skolos&Wedell.png"/></div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-title"><h4>Skolos & Wedell Book design</h4></div>
+                        <div class="portfolio-description">
+                            <p2>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ac orci nec velit
+                                sagittis euismod quis non purus. Aliquam vel volutpat enim. Nulla sollicitudin ligula ac
+                                gravida finibus. Vestibulum enim metus, consequat sit amet maximus at, convallis posuere
+                                enim.
+                            </p2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="centered-button-div">
+         <div class="centered-button-div"><a class="button-primary" target="_blank"> See More</a></div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="faqs">
+    <div class="container">
+        <div class="h1"><h1>FAQs</h1></div>
+        <div class="faq-question-section">
+            <div class="faq-question-answer" >
+                <div class="question"><h3>When will you be graduating from SDSU?</h3>
+                    <div class="down-button" id="downButton" onclick="downButton()"></div>
+                </div>
+                <div class="answer"><p>I will graduate in Spring of 2025 with a Graphic Design major and a Marketing
+                    minor. See <a class="textto" href="#contact">Experiences</a> for more!</p></div>
+            </div>
+            <div class="faq-question-answer">
+                <div class="question">
+                    <h3>What do you have planned for after graduation?</h3>
+                    <div class="down-button"></div>
+                </div>
+                <div class="answer"><p>After graduation, I plan to in expand into the UI/UX Field. for inquiries about
+                    booking me, fill out the <a class="textto" href="#contact">Contacts form.</a></p></div>
+            </div>
+            <div class="faq-question-answer">
+                <div class="question">
+                    <h3>What was your favorite class you took at SDSU?</h3>
+                    <div class="down-button"></div>
+                </div>
+                <div class="answer"><p>My favorite class I have taken is a ceramics class because I got to make mugs and
+                    bowls for myself.</p></div>
+            </div>
+            <div class="faq-question-answer">
+                <div class="question">
+                    <h3>What work are you most proud producing at SDSU?</h3>
+                    <div class="down-button"></div>
+                </div>
+                <div class="answer">I’m most proud of my Mailroom App and Backend Software UI design I made during my
+                    internship this past summer. Browse through my work in <a class="textto" href="#portfolio">Portfolio.</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" style="display: flex; justify-content:center;">
+    <div class="contact-container" style="width: 960px;">
+        <div><img alt="contact" class="image" src="images/Portfolio_Contact.png"/></div>
+        <div class="subheading"><h2>For any media-related inquires, design commissions, or collaborations, please email
+            at kuoclaire0@gmail.com, fill out the form down below, or reach out via IG.</h2></div>
+        <form>
+            <div class="contact-form"></div>
+            <div class="contact-section">
+                <label for="contact-input-title">First & Last name</label>
+                <input class="contact-input-form" type="ex:Jane Doe" id="name" name="name" required>
+            </div>
+            <div class="contact-section">
+                <label for="contact-input-title">Email Address</label>
+                <input class="contact-input-form" type="Email" id="email" name="email" required>
+            </div>
+            <div class="contact-section">
+                <label for="contact-input-title">Subject</label>
+                <input class="contact-input-form" type="Subject" id="sbuject" name="subject" required>
+            </div>
+            <div class="contact-section">
+                <label for="contact-input-title">Leave a message!</label>
+                <textarea class="contact-input-large-form"></textarea>
+            </div>
+            <div class="centered-button-div"><input class="button-secondary" type="submit" value="Submit"></div>
+    </div>
+    </form>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<footer>
+    <div class="container">
+        <div class="footer">
+            <div class="footer-content">
+                <nav>
+                    <ul class="footer-links">
+                        <li><a class="footerlink" href="#header">Home</a></li>
+                        <li><a class="footerlink" href="#about">About</a></li>
+                        <li><a class="footerlink" href="#experience">Experience</a></li>
+                        <li><a class="footerlink" href="#portfolio">Portfolio</a></li>
+                        <li><a class="footerlink" href="#faqs">FAQs</a></li>
+                        <li><a class="footerlink" href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="social-media-links">
+                    <div class="social_media_linkedin"></div>
+                    <div class="social_media_Instagram"></div>
+                    <div class="social_media_Pinterest"></div>
+                </div>
+            </div>
+            <img alt="logo" class="footer-logo" src="images/Logo.png">
+            <div class="copyright"><p>Copyright © 2024, All Rights Reserved</p></div>
+        </div>
+</footer>
+<script src="script.js">
+</script>
+</body>
+</html>

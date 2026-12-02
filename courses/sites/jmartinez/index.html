@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Art 444 Student">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Jessica Martinez</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="mobile-menu">
+    <img src="images/mobile.svg" onclick="revealMenu()" alt="mobile menu icon" class="hamburger" id="hamburger">
+  </div>
+  <div id="darkmodebutton" class="darkmodebutton" onclick="darkMode()"></div>
+  <nav id="nav" class="dropdown-content">
+    <a href="#header" onclick="closeMenu()" class="linkstyling">Home</a>
+    <a href="#about" onclick="closeMenu()" class="linkstyling">About</a>
+    <a href="#skills" onclick="closeMenu()" class="linkstyling">Skills</a>
+    <a href="#gallery" onclick="closeMenu()" class="linkstyling">Gallery</a>
+    <a href="#FAQs" onclick="closeMenu()" class="linkstyling">FAQs</a>
+  </nav>
+<!-- MAIN HEADER --> 
+  <section id="header" class="header">
+    <div class="container">
+      <span class="h3">Hi! I'm</span>
+      <h1>Jessica Martinez</h1>
+    </div>
+  </section>
+  
+<!-- ABOUT SECTION --> 
+<section id="about">
+  <div class="about">
+    <div class="section-title"><h2>About Me</h2></div>
+    <div class="about-me">
+        <img src="images/me.JPG" alt="Photo of Me" class="me" />
+        <p class="me-summary">Hello! I’m a returning student in my last year at San Diego State University. I am majoring in Art with an emphasis in Multimedia Design. The areas of focus I’m most interested in are Typography, Graphic Design, Web Design and Photography.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->  
+<section id="skills" class="myskills">
+  <div class="skills">
+    <div class="section-title"><h2>Skills</h2></div>
+      <div class="skills-grid">
+        <div class="indv-skills"><img src="images/ps.svg" alt="Photoshop" class="svgs" id="ps-svg"/><br>Photoshop</div>
+        <div class="indv-skills"><img src="images/illus.svg" alt="Illustrator" class="svgs" id="illus-svg" /><br>Illustrator</div>
+        <div class="indv-skills"><img src="images/indesign.svg" alt="InDesign" class="svgs" id="indesign-svg" /><br>InDesign</div>
+        <div class="indv-skills"><img src="images/figma.svg" alt="Figma" class="svgs" id="figma-svg" /><br>Figma</div>
+        <div class="indv-skills"><img src="images/adapt.svg" alt="Adaptability" class="svgs" id="adapt-svg" /><br>Adaptability</div>
+        <div class="indv-skills"><img src="images/creativity.svg" alt="Creativity" class="svgs" id="creativity-svg" /><br>Creativity</div>
+        <div class="indv-skills"><img src="images/team.svg" alt="Teamwork" class="svgs" id="team-svg" /><br>Teamwork</div>
+        <div class="indv-skills"><img src="images/time.svg" alt="Time Management" class="svgs" id="time-svg" /><br>Time<br>Management</div>
+      </div>
+      <!-- <div class="skills-grid-dark">
+        <div class="indv-skills"><img src="images/psdark.svg" alt="Photoshop" class="svgs"/><br>Photoshop</div>
+        <div class="indv-skills"><img src="images/illusdark.svg" alt="Illustrator" class="svgs" /><br>Illustrator</div>
+        <div class="indv-skills"><img src="images/indesigndark.svg" alt="InDesign" class="svgs" /><br>InDesign</div>
+        <div class="indv-skills"><img src="images/figmadark.svg" alt="Figma" class="svgs" /><br>Figma</div>
+        <div class="indv-skills"><img src="images/adaptdark.svg" alt="Adaptability" class="svgs" /><br>Adaptability</div>
+        <div class="indv-skills"><img src="images/creativitydark.svg" alt="Creativity" class="svgs" /><br>Creativity</div>
+        <div class="indv-skills"><img src="images/teamdark.svg" alt="Teamwork" class="svgs" /><br>Teamwork</div>
+        <div class="indv-skills"><img src="images/timedark.svg" alt="Time Management" class="svgs" /><br>Time<br>Management</div>
+      </div> -->
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->  
+<section id="gallery">
+  <div class="gallery">
+    <div class="section-title"><h2>Gallery</h2></div>
+      <!-- <div class="slideshow">
+        <a target="_blank" href="images/book.jpg"><img src="images/book.jpg" class="jpg" alt="Typography Fundamentals Book"  /></a>
+        <a target="_blank" href="images/kayaks.jpg"><img src="images/kayaks.jpg" class="jpg" alt="Kayaks" /></a>
+        <a target="_blank" href="images/stairs.jpg"><img src="images/stairs.jpg" class="jpg" alt="Wooden Stairs" /></a>
+        <a target="_blank" href="images/crystals.jpg"><img src="images/crystals.jpg" class="jpg" alt="Crystals" /></a>
+        <a target="_blank" href="images/Conflict.jpg"><img src="images/Conflict.jpg" class="jpg" alt="Self Conflict" /></a>
+        <a target="_blank" href="images/PosterPanel1.jpg"><img src="images/PosterPanel1.jpg" class="jpg" alt="Poster Panel 1" /></a>
+        <a target="_blank" href="images/PosterPanel2.jpg"><img src="images/PosterPanel2.jpg" class="jpg" alt="Poster Panel 2" /></a>
+        <a target="_blank" href="images/PosterPanel3.jpg"><img src="images/PosterPanel3.jpg" class="jpg" alt="Poster Panel 3" /></a>
+      </div> -->
+  <!-- Slideshow container -->
+<div class="slideshow-container">
+
+  <!-- Full-width images with number and caption text -->
+  <div class="mySlides fade">
+    <div class="numbertext">1 / 8</div>
+    <img src="images/book.jpg" class="jpg" alt="Typography Fundamentals Book" style="width:100%">
+    <div class="text">Typography Fundamentals Book</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">2 / 8</div>
+    <img src="images/kayaks.jpg" class="jpg" alt="Kayaks" style="width:100%">
+    <div class="text">Kayaks</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">3 / 8</div>
+    <img src="images/stairs.jpg" class="jpg" alt="Wooden Stairs" style="width:100%">
+    <div class="text">Wooden Stairs</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">4 / 8</div>
+    <img src="images/crystals.jpg" class="jpg" alt="Crystals" style="width:100%">
+    <div class="text">Crystals</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">5 / 8</div>
+    <img src="images/Conflict.jpg" class="jpg" alt="Self Conflict" style="width:100%">
+    <div class="text">Inner Conflict</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">6 / 8</div>
+    <img src="images/PosterPanel1.jpg" class="jpg" alt="Poster Panel 1" style="width:100%">
+    <div class="text">Triptych Poster Panel 1</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">7 / 8</div>
+    <img src="images/PosterPanel2.jpg" class="jpg" alt="Poster Panel 2"  style="width:100%">
+    <div class="text">Triptych Poster Panel 2</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">8 / 8</div>
+    <img src="images/PosterPanel3.jpg" class="jpg" alt="Poster Panel 3" style="width:100%">
+    <div class="text">Triptych Poster Panel 3</div>
+  </div>
+
+  <!-- Next and previous buttons -->
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+<br>
+
+<!-- The dots/circles -->
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span>
+  <span class="dot" onclick="currentSlide(2)"></span>
+  <span class="dot" onclick="currentSlide(3)"></span>
+  <span class="dot" onclick="currentSlide(4)"></span>
+  <span class="dot" onclick="currentSlide(5)"></span>
+  <span class="dot" onclick="currentSlide(6)"></span>
+  <span class="dot" onclick="currentSlide(7)"></span>
+  <span class="dot" onclick="currentSlide(8)"></span>
+</div>
+</div>
+</section>
+
+<!-- FAQ SECTION -->  
+<section id="FAQs" class="FAQs">
+  <div class="questions">
+    <div class="section-title"><h2>Frequently Asked Questions</h2></div>
+      <div class="indv-question">
+        <details>
+        <summary>When will you be graduating from SDSU?</summary>
+        <p>I will be graduating after Fall 2025.</p>
+       </details>
+      </div>
+      <div class="indv-question">
+        <details>
+        <summary>What do you have planned for after graduation?</summary>
+        <p>After graduation I plan to look for full-time work in the multimedia or graphic design field while I maintain my current position.</p>
+        </details>
+      </div>
+      <div class="indv-question">
+        <details>
+        <summary>What was your favorite class you took at SDSU?</summary>
+        <p>My favorite class at SDSU was Jewelry and Metals. I was able to learn to create wearable items in a new medium I was initially nervous about. It was a very fun but challenging class. </p>
+        </details>
+      </div>
+      <div class="indv-question">
+        <details>
+        <summary>What work are you most proud producing at SDSU?</summary>
+        <p>I think I’m most proud of the triptych poster I created in Typography. Going into the class I had zero knowledge of typography and learned a lot in a short time.</p>
+        </details>
+      </div>  
+  </div>
+</section>
+<!-- <img src="images/scrolltop.svg" onclick="topFunction()" id="topbutton" /> -->
+<!-- FOOTER SECTION -->  
+<footer>
+  <div class="footer">
+      <p>Jessica Martinez. Copywrite © 2025, All Rights Reserved</p>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

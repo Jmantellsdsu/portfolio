@@ -1,0 +1,442 @@
+/* TABLET VIEW */
+@media only screen and (max-width:1080px) {
+
+
+
+
+
+/* TABLET HOME PAGE */
+
+/* Tablet Nav Bar */
+
+ .nav-links {
+    display: none;
+      }
+
+
+ .navlogo {
+    width: 50%;
+    align-self: center;
+    max-width: 291px;
+         }
+
+
+ .toggle { 
+    width: 60%;
+    max-width: 70px;
+         }
+
+
+ .menu {
+    display: block;
+    width: 40%;
+    margin: 10px; 
+      }
+
+
+
+
+/* Tablet Main Header */
+
+ .click-arrow {
+    display: flex;
+    flex-direction: row;
+    }
+
+
+ span.click {
+    font-size: 30px;
+       }
+ 
+
+ span.about {
+    margin: 0px;
+       }
+
+
+ .about {
+    font-size: 15px;
+    margin: 20px;
+    padding-left: 5px;
+      }
+
+
+ .arrow {
+    width: 7%;
+    align-self: center;
+    max-width: 50px;
+    }
+
+ .cloud {
+    width: 80%;
+    margin-top: 20px;
+
+      }
+
+
+ .welcome {
+        font-size: 65px
+    }
+
+
+
+/* Tablet Stars */
+
+ .star-1 {
+    transform: scale(.7);
+    position: absolute;
+    top: 25%;
+    left: 5%;
+        }
+
+
+ .star-2 {
+    transform: scale(.7);
+    position: absolute;
+    top: 90%;
+    left: 10%;
+          }
+
+
+ .star-3 {
+    transform: scale(.7);
+    position: absolute;
+    top: 98%;
+    left: 80%;
+           }
+
+
+ .star-4 {
+    transform: scale(.7);
+    width: 92px;
+    position: absolute;
+    top: 15%;
+    right: 20%;
+            }
+
+
+ .star-5 {
+    transform: scale(.7);
+    position: absolute;
+    top: 50%;
+    right: 1%;
+             }
+
+
+
+
+/* Tablet Gallery*/
+
+.title {
+   font-size: 35px; 
+       }
+
+.description {
+   font-size: 15px;
+}
+
+
+
+/* Tablet Footer */
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+             }
+
+
+
+
+/* TABLET ABOUT PAGE */
+
+.intro {
+   font-size: 25px;
+}
+
+
+.bio {
+      font-size: 14px;
+}
+
+
+.home-button {
+    position: absolute;
+    bottom: 20px;
+    right: 45px;
+}
+
+
+.faq-title {
+   font-size: 35px;
+}
+
+
+.question {
+   font-size: 20px;
+}
+
+
+.answer-paragraph {
+   font-size: 13px;
+}
+
+section#faqs {
+   padding-top: 35px;
+}
+
+.accordion__wrapper {
+    width: 50%;
+    margin: auto;
+     }   
+
+/* Tablet End */}
+
+
+
+
+
+
+
+
+
+
+
+
+/* MOBILE VIEW */
+@media only screen and (max-width: 630px) {
+
+
+
+
+/* HOME PAGE */
+
+
+/* Mobile Nav Bar */
+
+ .nav-links {
+    display: none;
+         }
+
+
+ .navlogo {
+    width: 40%;
+    align-self: center;
+         }
+
+
+ .toggle { 
+    width: 40%
+         }
+
+
+ .menu {
+    display: block;
+    width: 20%;
+    margin: 10px; 
+      }
+
+
+.dropdown.show {
+   margin-top:0;
+   width: 100vw;
+}
+
+
+.reffy {
+    width: 100%;
+   
+}
+
+
+/* Mobile Main Header */
+
+ .click-arrow {
+    display: flex;
+    flex-direction: row;
+      }
+
+
+ span.click {
+    
+    font-size: 20px;
+      }
+ 
+
+ .about {
+    font-size: 9px;
+    margin: 10px;
+    padding-left: 5px
+      }
+
+
+ .arrow {
+    width: 8%;
+    margin-left: 0px;
+    align-self: center;
+    transform: rotate(20deg);
+     }
+
+
+ .cloud {
+    width: 80%;
+    margin-top: 10px;
+      }
+
+
+ .welcome {
+    font-size: 40px
+
+    }
+
+section#faqs {
+   padding-top: 12px;
+}
+
+
+
+
+
+/* Tablet Stars */
+
+ .star-1 {
+    display: none;
+        }
+
+
+ .star-2 {
+    display: none;
+          }
+
+
+ .star-3 {
+    display: none;
+           }
+
+
+ .star-4 {
+    display: none;
+            }
+
+
+ .star-5 {
+    display: none;
+             }
+
+
+
+/* Mobile Gallery*/
+
+
+ .title {
+    font-size: 32px;
+        }
+
+
+ .subtitle {
+    font-size: 17px;
+             }
+
+
+ .gallery-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60%
+             }
+
+
+ .description {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    margin-top: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 15px;
+             }
+
+
+
+
+
+
+/* Mobile Footer */
+
+
+
+
+
+
+
+/* MOBILE ABOUT PAGE */
+
+
+ .about-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+         }
+
+
+ .intro {
+    font-size: 20px;
+        }
+
+
+ .bio {
+    font-size: 14px;
+     }
+
+
+ aside {
+    scale: 80%;
+       }
+
+
+ .home-button {
+    position: absolute;
+    right: 50%;
+    margin-right: -60px;
+        }
+
+
+ .faq-title {
+    font-size: 30px;
+          }
+
+
+ .question {
+    font-size: 19px;
+     }
+
+
+  .answer-paragraph {
+    font-size: 14px;
+     }
+
+section.about-header {
+    padding: 28px 32px;
+}
+
+
+
+
+
+
+
+/* Mobile End */}
+
+
+
+
+/* MOBILE VIEW */
+@media only screen and (max-width: 580px) {
+
+   .accordion__wrapper{
+   padding: 5rem 8rem;}
+
+
+}

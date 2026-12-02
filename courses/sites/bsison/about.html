@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+
+    <script>
+        const saved = localStorage.getItem('theme');
+        if (saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+</head>
+
+<body>
+    <!-- Nav-->
+    <nav>
+        <div id="mobile-menu">
+            <div class="exit-icon">
+                <img src="icons/exit-icon.svg" alt="exit" onclick="showMobileLinks()" />
+            </div>
+            <a href="index.html">Home</a>
+            <div class="semester_links">
+                <div class="semester-hover">
+                    <div class="semester-main">
+                        <a>Semesters</a>
+                        <img src="icons/arrow.svg" />
+                    </div>
+                    <div class="semester-dropdown">
+                        <a href="index.html#section-1" class="semester-option" onclick="showMobileLinks()">Semester
+                            1</a>
+                        <a href="#section-3" class="semester-option" onclick="showMobileLinks()">Semester 3</a>
+                        <a href="#section-4" class="semester-option" onclick="showMobileLinks()">Semester 4</a>
+                        <a href="#section-2" class="semester-option" onclick="showMobileLinks()">Semester 2</a>
+                        <a href="#section-5" class="semester-option" onclick="showMobileLinks()">Semester 5</a>
+                        <a href="#section-6" class="semester-option" onclick="showMobileLinks()">Semester 6</a>
+                    </div>
+                </div>
+            </div>
+            <a href="about.html">About</a>
+        </div>
+        <div id="top" class="container">
+            <div id="logo">
+                BEN<br />SISON
+            </div>
+            <div id="nav_links">
+                <div class="desktop_links">
+                    <a href="index.html">Home</a>
+                    <div class="semester_links">
+                        <div class="semester-hover">
+                            <div class="semester-main">
+                                <a>Semesters</a>
+                                <img src="icons/arrow.svg" />
+                            </div>
+                            <div class="semester-dropdown">
+                                <a
+                                    href="https://bsison-sdsu.github.io/art444_bsison_college_timeline_site/index.html#section-1">Semester
+                                    1</a>
+                                <a
+                                    href="https://bsison-sdsu.github.io/art444_bsison_college_timeline_site/index.html#section-2">Semester
+                                    2</a>
+                                <a
+                                    href="https://bsison-sdsu.github.io/art444_bsison_college_timeline_site/index.html#section-3">Semester
+                                    3</a>
+                                <a
+                                    href="https://bsison-sdsu.github.io/art444_bsison_college_timeline_site/index.html#section-4">Semester
+                                    4</a>
+                                <a
+                                    href="https://bsison-sdsu.github.io/art444_bsison_college_timeline_site/index.html#section-5">Semester
+                                    5</a>
+                                <a
+                                    href="https://bsison-sdsu.github.io/art444_bsison_college_timeline_site/index.html#section-6">Semester
+                                    6</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="about.html">About</a>
+                </div>
+                <div class="hamburger">
+                    <img src="icons/hamburger.svg" onclick="showMobileLinks()" />
+                </div>
+                <img id="dark-mode-toggle" src="icons/dark_mode_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg" />
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- About-->
+    <section id="about">
+        <div class="container">
+            <h1 class="semester_h1 mobile">About Me</h1>
+            <img src="images/about_me.jpg" />
+            <div class="about_copy">
+                <h1 class="semester_h1">About Me</h1>
+                <p class="semester_p">
+                    I was born in Vegas but raised in San Diego and grew up loving basketball, hip hop, tech, and
+                    Minecraft.
+                    Growing up I never really knew what I wanted to do as a career but went into college as a compsci
+                    major
+                    because of my love for tech. While attending college I lost motivation and took a year and a half
+                    break
+                    to work and learn coding on my own. After a while, I came back and decided to pursue graphic design
+                    as I
+                    found way more enjoyment in designing websites than coding them. Today, I’m more happy with my
+                    position
+                    in school and still learning coding to hopefully get into UI/UX Design.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- FAQ-->
+    <section id="faq">
+        <div class="container">
+            <h2 class="semester_h2">FAQ</h2>
+            <div class="question_container">
+                <div class="q_inner_container">
+                    <h3 class="faq-headline">What was your favorite project you produced at SDSU?</h3>
+                    <div class="q_copy_cont">
+                        <p>My favorite project I produced at SDSU was my final project for ART 344 which was a
+                            website that shared my passion for culture and design.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="question_container">
+                <div class="q_inner_container">
+                    <h3 class="faq-headline">What do you have planned for after graduation?</h3>
+                    <div class="q_copy_cont">
+                        <p>After graduation I plan to work in UI/UX Design and continue learning more about web
+                            development.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="question_container">
+                <div class="q_inner_container">
+                    <h3 class="faq-headline">What was your favorite class you took at SDSU?</h3>
+                    <div class="q_copy_cont">
+                        <p>My favorite class was ART 342A and ART 344 both of my professors were very helpful and made
+                            the class enjoyable.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="question_container">
+                <div class="q_inner_container">
+                    <h3 class="faq-headline">What work are you most proud producing at SDSU?</h3>
+                    <div class="q_copy_cont">
+                        <p>I am most proud of producing projects in my design classes that share my passion for culture
+                            and design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+
+        <div class="container">
+            <div id="contact_info">
+                <p>Work with me:</p>
+                <a href="mailto:bensisonx@gmail.com">bensisonx@gmail.com</a>
+                <p>Graphic / Web Designer</p>
+            </div>
+            <div id="socials">
+                <a href="https://www.instagram.com/benseeson/?hl=en" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com/in/benjamin-sison-4508a122a" target="_blank">Linkdin</a>
+            </div>
+            <div id="copyright">
+                <a href="#top">Back to the top</a>
+                <p><span style="font-family: Arial, sans-serif;">&copy;</span> 2026 Ben Sison. All rights reserved.</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

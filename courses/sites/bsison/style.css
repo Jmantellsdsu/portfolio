@@ -1,0 +1,475 @@
+/*CSS comment*/
+
+:root {
+    --primary-bg-color: #F8F5EF;
+    --primary-text-color: #0E0A00;
+    --primary-font: 'Switzer', Helvetica, Arial, sans-serif;
+    --secondary-font: 'Unnamed', Arial, Helvetica, sans-serif;
+    --hover-state-color: #8c8c8b;
+    --h1-desktop: 6em;
+    --h2-desktop: 3.5em;
+    --h3-desktop: 2.25em;
+    --p-desktop: 1.125em;
+    --h1-tablet: 5.375em;
+    --h2-tablet: 2em;
+    --h3-tablet: 1.5em;
+    --p-tablet: 1em;
+    --h1-mobile: 2.5em;
+    --h2-mobile: 1.75em;
+    --h3-mobile: 1em;
+    --p-mobile: 0.875em;
+    --faq-headline: 1.5em;
+    --h1-sem-desktop: 3em;
+    --h2-sem-desktop: 2em;
+    --h3-sem-desktop: 1em;
+    --p-sem-desktop: 0.55em;
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: unnamed;
+    src: url(fonts/heming_variable.ttf);
+}
+
+@font-face {
+    font-family: switzer;
+    src: url(font/Switzer-Medium.woff);
+}
+
+html {
+    font-family: switzer, Arial, Helvetica, sans-serif;
+    font-size: var(--p-desktop);
+    color: var(--primary-text-color);
+}
+
+* {
+    transition: color 0.5s ease, background-color 0.5s ease, border-color 0.5s ease, filter 0.5s ease;
+}
+
+.question_container:hover, .faq-headline:hover {
+    border-color: var(--hover-state-color);
+    color: var(--hover-state-color);
+    transition: color 0.05s ease, border-color 0.05s ease;
+}
+
+.hook,
+.subhook,
+.semester_h1,
+.semester_h2,
+.semester_h3 {
+    font-family: unnamed, Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin: 0;
+}
+
+.semester_h1 {
+    font-size: var(--h1-desktop);
+}
+
+.semester_h2 {
+    font-size: var(--h2-desktop);
+}
+
+.semester_h3 {
+    font-size: var(--h3-desktop);
+}
+
+.sem-h1, .sem-h2,.sem-h3 {
+    font-family: var(--secondary-font);
+    font-weight: 600;
+    margin: 0;
+}
+
+.sem-h1 {
+    font-size: var(--h1-sem-desktop);
+}
+
+.sem-h2 {
+    font-size: var(--h2-sem-desktop);
+}
+
+.sem-h3 {
+    font-size: var(--h3-sem-desktop);
+}
+
+.sem-p {
+    font-family: var(--primary-font);
+    font-size: var(--p-sem-desktop);
+}
+
+p {
+    margin: 0;
+}
+
+#hero,
+#about {
+    margin-top: 100px;
+}
+
+section {
+    margin: 350px 80px 350px 80px;
+}
+
+
+.breadcrumbs {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.breadcrumb {
+    width: 8px;
+    height: 8px;
+    background-color: var(--primary-text-color);
+}
+
+/* NAV CSS */
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+#nav_links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.desktop_links {
+    display: flex;
+    align-items: baseline;
+    gap: 30px;
+}
+
+#mobile-menu {
+    display: none;
+}
+
+#nav_links a {
+    color: var(--primary-text-color);
+    text-decoration: none;
+    font-weight: 400;
+}
+
+nav {
+    margin: 0 80px;
+}
+
+.semester_links {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.semester-hover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.semester-hover img {
+    transform: rotate(90deg);
+}
+
+.semester-main {
+    display: flex;
+    align-items: center;
+}
+
+.semester-dropdown {
+    display: none;
+}
+
+.semester-dropdown.open {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 100%;
+    background-color: var(--primary-bg-color);
+}
+
+.hamburger {
+    display: none;
+}
+
+/* BODY CSS */
+
+body {
+    margin: 0;
+    padding-top: 20px;
+    background-color: var(--primary-bg-color);
+}
+
+.hook {
+    font-size: 11vw;
+    line-height: 10vw;
+    min-height: 30vw;
+}
+
+.subhook a {
+    color: rgba(0, 0, 0, 0.3);
+    font-weight: 400;
+}
+
+.sub_arrow {
+    transform: rotate(90deg);
+    display: inline-block;
+}
+
+#hero .hero_container {
+    margin: 100px 0 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: last baseline;
+}
+
+/* SECTION CSS */
+
+.sem-section {
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.sem-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.sem-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 60%;
+    gap: 10px;
+}
+
+.img-container {
+    display: flex;
+    justify-content: flex-end;
+    width: 50%;
+}
+
+/* CAROUSEL CSS */
+.carousel {
+    width: 100%;
+}
+
+.carousel-track {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid var(--primary-text-color);
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+    transition: background-color 0.3s ease;
+}
+
+.carousel-dot.active {
+    background-color: var(--primary-text-color);
+}
+
+/* v1 SEMESTER SECTION CSS */
+
+section .container.semesters {
+    max-width: 950px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.semester_p {
+    width: 90%;
+}
+
+.image_container {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 0;
+}
+
+.image_container img {
+    width: 32%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: var(--primary-text-color) solid 3px;
+    border-radius: 5px;
+}
+
+/* ABOUT CSS */
+
+#about .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    max-width: 950px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+#about .container img {
+    width: 40%;
+    object-fit: cover;
+    border: var(--primary-text-color) solid 3px;
+    border-radius: 15px;
+}
+
+.about_copy p {
+    text-wrap: pretty;
+}
+
+.semester_h1.mobile {
+    display: none;
+}
+
+/* FAQ CSS */
+
+#faq .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 0 150px;
+}
+
+#faq .container .semester_h1 {
+    align-self: center;
+}
+
+.question_container {
+    border: var(--primary-text-color) solid 3px;
+    padding: 20px 20px;
+    border-radius: 10px;
+    width: 100%;
+    display: flex;
+}
+
+.q_copy_cont {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.5s ease;
+}
+
+.q_copy_cont p {
+    color: var(--primary-text-color);
+    padding: 20px 0 0 0;
+    font-size: var(--p-desktop);
+}
+
+.faq-headline {
+    font-family: var(--secondary-font);
+    font-size: var(--faq-headline);
+    color: var(--primary-text-color);
+    margin: 0;
+}
+
+.semester_h3 {
+    text-wrap: pretty;
+}
+
+/* FOOTER CSS */
+
+footer {
+    font-family: var(--secondary-font);
+    font-weight: 400;
+    margin: 0;
+}
+
+footer a {
+    color: #F8F5EF;
+    text-decoration: underline;
+}
+
+footer .container {
+    background-color: #121212;
+    color: #F8F5EF;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 80px;
+}
+
+#contact_info,
+#socials,
+#copyright {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+    --primary-bg-color: #0E0A00;
+    --primary-text-color: #F8F5EF;
+}
+
+[data-theme="dark"] body {
+    background-color: #0E0A00;
+    color: #F8F5EF;
+}
+
+[data-theme="dark"] nav img {
+    filter: invert(1);
+}
+
+[data-theme="dark"] .subhook a {
+    color: #AEABA7;
+}
+
+/* Blinking Cursor */
+
+.cursor {
+    display: inline-block;
+    font-weight: 300;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}

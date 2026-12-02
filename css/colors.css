@@ -1,0 +1,91 @@
+:root {
+    --purple-50: #F1EEF6;
+    --purple-100: #D7D1E6;
+    --purple-200: #BEB3D6;
+    --purple-300: #A495C6;
+    --purple-400: #8B77B6;
+    --purple-500: #7159A6;
+    /* MAIN BRAND PURPLE */
+    --purple-600: #5F4B8B;
+    --purple-700: #49396A;
+    --purple-800: #34294C;
+    --purple-900: #20192E;
+    --purple-950: #0B0911;
+    --yellow-50: #FFFBE6;
+    --yellow-100: #FFF3B8;
+    --yellow-200: #FFEB8A;
+    /* MAIN BRAND YELLOW */
+    --yellow-300: #FFE670;
+    --yellow-400: #FFDC2E;
+    --yellow-500: #FFD500;
+    --yellow-600: #D1AE00;
+    --yellow-700: #A38800;
+    --yellow-800: #756200;
+    --yellow-900: #473C00;
+    --yellow-950: #1A1500;
+    --magenta-50: #F5EEF6;
+    --magenta-100: #E3D1E6;
+    --magenta-200: #D1B3D6;
+    --magenta-300: #BF95C6;
+    --magenta-400: #AC77B6;
+    /* MAIN BRAND MAGENTA */
+    --magenta-500: #9959A4;
+    --magenta-600: #7F4988;
+    --magenta-700: #63396A;
+    --magenta-800: #47294C;
+    --magenta-900: #2B192E;
+    --magenta-950: #0F0911;
+
+    --light-mode: 241, 238, 246;
+    --dark-mode: 33, 25, 47;
+    --light-card: rgba(241, 241, 241, .5);
+    --dark-card: rgba(19, 19, 19, .5);
+
+    --success-50: #ECF9EB;
+    --success-100: #CAEFC8;
+    --success-200: #A7E5A4;
+    --success-300: #85DA81;
+    --success-400: #63D05D;
+    --success-500: #3FC138;
+    --success-600: #35A22F;
+    --success-700: #297E25;
+    --success-800: #1E5B1A;
+    --success-900: #123710;
+    --success-950: #061406;
+
+    --info-50: #E9FAFB;
+    --info-100: #C2F2F5;
+    --info-200: #9AE9EF;
+    --info-300: #73E0E8;
+    --info-400: #4BD8E2;
+    --info-500: #37D2DE;
+    --info-600: #1DAAB4;
+    --info-700: #17858C;
+    --info-800: #105F65;
+    --info-900: #0A3A3D;
+    --info-950: #041516;
+
+    --warning-50: #FFFBE6;
+    --warning-100: #FFF3B8;
+    --warning-200: #FFEB8A;
+    --warning-300: #FFE45C;
+    --warning-400: #FFDC2E;
+    --warning-500: #EFC700;
+    --warning-600: #D1AE00;
+    --warning-700: #A38800;
+    --warning-800: #756200;
+    --warning-900: #473C00;
+    --warning-950: #1A1500;
+
+    --danger-50: #FCEFE8;
+    --danger-100: #F8D1BF;
+    --danger-200: #F3B396;
+    --danger-300: #EE966D;
+    --danger-400: #E97844;
+    --danger-500: #DD581A;
+    --danger-600: #BB4A16;
+    --danger-700: #923A11;
+    --danger-800: #692A0C;
+    --danger-900: #401907;
+    --danger-950: #170903;
+}

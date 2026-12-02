@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 32 32">
+  <!-- Generator: Adobe Illustrator 29.8.11, SVG Export Plug-In . SVG Version: 2.1.1 Build 11)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #5f4b8b;
+      }
+
+      .st1 {
+        fill: #ffe670;
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M4.8,27.2s2.7,2.2,11.2,2.2,11.2-2.2,11.2-2.2c0,0,2.2-2.8,2.2-11.3s-2.2-11.2-2.2-11.2c0,0-2.8-2.2-11.2-2.2s-11.2,2.2-11.2,2.2c0,0-2.2,2.8-2.2,11.2s2.2,11.3,2.2,11.3h0Z"/>
+  <g>
+    <path class="st1" d="M23.2,10.2c-.4,0-.7-.1-1-.4-.3-.3-.4-.6-.4-.9s.1-.7.4-.9c.3-.3.6-.4,1-.4s.7.1,1,.4.4.6.4.9-.1.7-.4.9-.6.4-1,.4Z"/>
+    <rect class="st1" x="22" y="11.2" width="2.4" height="13.1"/>
+    <rect class="st1" x="18.4" y="11.2" width="2.4" height="10.3"/>
+    <rect class="st1" x="14.8" y="11.2" width="2.4" height="10.3"/>
+    <rect class="st1" x="11.2" y="11.2" width="2.4" height="10.3"/>
+    <path class="st1" d="M8.8,10.2c-.4,0-.7-.1-1-.4-.3-.3-.4-.6-.4-.9s.1-.7.4-.9c.3-.3.6-.4,1-.4s.7.1,1,.4.4.6.4.9-.1.7-.4.9-.6.4-1,.4Z"/>
+    <rect class="st1" x="7.6" y="11.2" width="2.4" height="13.1"/>
+  </g>
+</svg>

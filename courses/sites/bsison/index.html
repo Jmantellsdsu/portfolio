@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> College Timeline </title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+
+    <script>
+        const saved = localStorage.getItem('theme');
+        if (saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+</head>
+
+
+
+<body>
+
+    <!-- Nav And Hero-->
+    <nav>
+        <div id="mobile-menu">
+            <div class="exit-icon">
+                <img src="icons/exit-icon.svg" alt="exit" onclick="showMobileLinks()" />
+            </div>
+            <a href="index.html">Home</a>
+            <div class="semester_links">
+                <div class="semester-hover">
+                    <div class="semester-main">
+                        <a>Semesters</a>
+                        <img src="icons/arrow.svg" />
+                    </div>
+                    <div class="semester-dropdown">
+                        <a href="#section-1" class="semester-option" onclick="showMobileLinks()">Semester 1</a>
+                        <a href="#section-3" class="semester-option" onclick="showMobileLinks()">Semester 3</a>
+                        <a href="#section-4" class="semester-option" onclick="showMobileLinks()">Semester 4</a>
+                        <a href="#section-2" class="semester-option" onclick="showMobileLinks()">Semester 2</a>
+                        <a href="#section-5" class="semester-option" onclick="showMobileLinks()">Semester 5</a>
+                        <a href="#section-6" class="semester-option" onclick="showMobileLinks()">Semester 6</a>
+                    </div>
+                </div>
+            </div>
+            <a href="about.html">About</a>
+        </div>
+        <div id="top" class="container">
+            <div id="logo">
+                BEN<br />SISON
+            </div>
+            <div id="nav_links">
+                <div class="desktop_links">
+                    <a href="index.html">Home</a>
+                    <div class="semester_links">
+                        <div class="semester-hover">
+                            <div class="semester-main">
+                                <a>Semesters</a>
+                                <img src="icons/arrow.svg" />
+                            </div>
+                            <div class="semester-dropdown">
+                                <a href="#section-1">Semester 1</a>
+                                <a href="#section-2">Semester 2</a>
+                                <a href="#section-3">Semester 3</a>
+                                <a href="#section-4">Semester 4</a>
+                                <a href="#section-5">Semester 5</a>
+                                <a href="#section-6">Semester 6</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="about.html">About</a>
+                </div>
+                <div class="hamburger">
+                    <img src="icons/hamburger.svg" onclick="showMobileLinks()" />
+                </div>
+                <img id="dark-mode-toggle" src="icons/dark_mode_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg" />
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="hero_container">
+            <h1 class="hook">My Time-<br>Line From<br>SWC → SDSU</h1>
+            <div class="subhook">
+                <a href="#section-1">Scroll For Info <span class="sub_arrow">→</span></a>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Semster one-->
+    <section id="section-1">
+        <div class="container semesters">
+            <div class="semester-heading">
+                <h2 class="semester_h1">SWC SEMESTER 1</h2>
+                <h3 class="semester_h2">FALL 2023</h3>
+            </div>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <span class="semester_h3">ART 100/GEOL100/GEOL101/PHIL12O</span>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <p class="semester_p">
+                In the fall 2023 I went back to school after taking a year and half break. Coming back I fully
+                transitioned from be a computer science major to becoming a graphic design student. In my first semester
+                back I
+                started picking at my GE’s with geology and philosophy. I also started my first major prep class which
+                was
+                drawing 1. These classes were nice way to get back into the rhythm of the college environment.
+            </p>
+            <div class="image_container">
+                <img src="images/art100_final_proj.jpg" />
+                <img src="images/geol_pics_.jpg" />
+                <img src="images/phil_120_comp.jpg" />
+            </div>
+        </div>
+    </section>
+
+
+    <!--Semester two-->
+    <section id="section-2">
+        <div class="container semesters">
+            <div class="semester-heading">
+                <h2 class="semester_h1">SWC SEMESTER 2</h2>
+                <h3 class="semester_h2">SPRING 2024</h3>
+            </div>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <span class="semester_h3">ART 101/ART 131/ART161/ART192/SOC115</span>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <p class="semester_p">
+                This semester I decided to get a lot more of my major prop classes out of the way, finishing art
+                electives, more GE requirements, and taking my first graphic design class. In the graphic design class I
+                took we
+                got more into of the branding side of the industry and learning illustrator. In the class I was able to
+                make
+                my first logo for a fake design studio ass my last project. Other class I took explored other mediums of
+                art like film and another introduced me to a lot of Filipino American history. The Fil-Am history taught
+                me
+                a lot about my own heritage and opened my eyes to what it means to be Filipino.
+            </p>
+            <div class="image_container">
+                <img src="images/art_161_logo.jpg" />
+                <img src="images/film_131.jpg" />
+                <img src="images/soc_115.jpg" />
+            </div>
+        </div>
+    </section>
+
+
+    <!--Semester three-->
+    <section id="section-3">
+        <div class="container semesters">
+            <div class="semester-heading">
+                <h2 class="semester_h1">SWC SEMESTER 3</h2>
+                <h3 class="semester_h2">SUMMER 2024</h3>
+            </div>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <span class="semester_h3">ART 151</span>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <p class="semester_p">
+                For this summer semester I really wanted to make sure that I was on track to transfer as soon as
+                possible so I decided to take an art history class to fulfill one of my major prop requirements. This
+                course covered
+                a bit about early Renaissance art and followed art history all the way up to modern art. My favorite
+                part
+                of art history we learned about in this course was the Pop art era as this movement is what I related to
+                the most and thought looked most appealing.
+            </p>
+            <div class="image_container">
+                <img src="images/mona_lisa_26_copy.jpg" />
+                <img src="images/art_151_2.jpg" />
+                <img src="images/art_151_3.jpg" />
+            </div>
+        </div>
+    </section>
+
+
+    <!--Semester four-->
+    <section id="section-4">
+        <div class="container semesters">
+            <div class="semester-heading">
+                <h2 class="semester_h1">SWC SEMESTER 4</h2>
+                <h3 class="semester_h2">FALL 2024</h3>
+            </div>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <span class="semester_h3">ART 103/ART160/ART168/CIS123</span>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <p class="semester_p">
+                By this semester I was pretty much done with most of my major prep requirements and took the graphic
+                design portfolio class. This class was very challenging as we always had at least two different projects
+                that
+                were due at the end of each month. While challenging I feel it was a great class to really push my
+                design
+                abilities. Other classes I took dealt with other art requirements, getting me into other mediums lik
+                sculpting and since I still had room I took a computer information systems class. This class just taught
+                the basics of web design and backend management data-management through php. I liked this class a lot as
+                I
+                still loved coding even after leaving compsci and the class was a joy to be in.
+            </p>
+            <div class="image_container">
+                <img src="images/art_103.jpg" />
+                <img src="images/art_168.jpg" />
+                <img src="images/cis_123.jpg" />
+            </div>
+        </div>
+    </section>
+
+
+    <!--Semester five-->
+    <section id="section-5">
+        <div class="container semesters">
+            <div class="semester-heading">
+                <h2 class="semester_h1">SWC SEMESTER 5</h2>
+                <h3 class="semester_h2">SPRING 2025</h3>
+            </div>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <span class="semester_h3">ART 102/ART170</span>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <p class="semester_p">
+                With this being the last semester I had at Southwestern community college I only had two more art class
+                to fulfill. I had to take ceramics and drawing 2. Both of these classes challenged me in art mediums I
+                don’t really enjoy. Drawing 2 introduced color in drawings and getting shading and colors right was a
+                big
+                challenge for me. In the end I did find small improvements in my drawing abilities. For ceramics, it was
+                tough learning all the techniques in molding clay and all the dirt and water we interacted with when
+                doing assignments left me all dirty by the end of class. In the end, I was able to get a hang of things
+                and
+                was even able to throw a nice little ceramic set as my final project.
+            <div class="image_container">
+                <img src="images/art_170_1.jpg" />
+                <img src="images/art_102.jpg" />
+                <img src="images/art_170_2.jpg" />
+            </div>
+        </div>
+    </section>
+
+
+    <!--Semester six-->
+    <section id="section-6">
+        <div class="container semesters">
+            <div class="semester-heading">
+                <h2 class="semester_h1">SWC SEMESTER 6</h2>
+                <h3 class="semester_h2">FALL 2025</h3>
+            </div>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <span class="semester_h3">ART341/ART 344/ART 345/BIOL 317/KOR430</span>
+            <div class="breadcrumbs">
+                <div class="breadcrumb"></div>
+                <div class="breadcrumb"></div>
+            </div>
+            <p class="semester_p">
+                The fall 2025 semester was my first semester at SDSU. This was a big milestone for me as I never really
+                thought I’d transfer from my community college. This semester is where I was able to get into more of
+                the classes that dealt heavy with graphic design but also introduced me to my upper division classes. I
+                learned more about graphic design through my graphic design 2 class and even learned about it’s history
+                in my
+                graphic design history class. I also enrolled in design for the internet 1, which got me to explore and
+                learn more about Figma. The other non-art related classes I took were interesting too. I got to learn
+                about dinosaurs and Korean culture and imperialism through film. In-all my first semester to me felt
+                like a
+                success and I already have nostalgia thinking about it.
+            <div class="image_container">
+                <img src="images/art_341.jpg" />
+                <img src="images/biol_170.jpg" />
+                <img src="images/kor_430.jpg" />
+            </div>
+        </div>
+    </section>
+
+    <footer>
+
+        <div class="container">
+            <div id="contact_info">
+                <p>Work with me:</p>
+                <a href="mailto:bensisonx@gmail.com">bensisonx@gmail.com</a>
+                <p>Graphic / Web Designer</p>
+            </div>
+            <div id="socials">
+                <a href="https://www.instagram.com/benseeson/?hl=en" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com/in/benjamin-sison-4508a122a" target="_blank">Linkdin</a>
+            </div>
+            <div id="copyright">
+                <a href="#top">Back to the top</a>
+                <p><span style="font-family: Arial, sans-serif;">&copy;</span> 2026 Ben Sison. All rights reserved.</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
