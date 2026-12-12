@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta charset="UTF-8">
+  <title>Heidi Thoi's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<!-- Main Navigation --> 
+<div onclick="darkMode()" class="darkmode"></div>
+<div onclick="myMenu()" class="mobile-menu" id="menuButton">
+  <!-- <div class="close"></div> -->
+</div>
+<header id="main-nav">
+  <nav>
+    <ul>
+      <div class="home_button">
+        <a href="#main-nav">HOME</a>
+      </div>
+      <div class="nav_links">
+        <a href="#about">ABOUT</a>
+      </div>
+      <div class="nav_links">
+        <a href="#skills">SKILLS</a>
+      </div>
+      <div class="nav_links">
+        <a href="#gallery">GALLERY</a>
+      </div>
+      <div class="nav_links">
+        <a href="#faqs">FAQS</a>
+      </div>
+      <div class="nav_links">
+        <a href="#contact">CONTACT</a>
+      </div>
+    </ul>
+  </nav>
+</header>
+
+
+<div id="mymenu" class="mobile-menu-popout">
+  <ul>
+    <div onclick="menuclose()" class="home_button">
+      <a href="#header">HOME</a>
+    </div>
+    <div onclick="menuclose()" class="nav_links">
+      <a href="#about">ABOUT</a>
+    </div>
+    <div onclick="menuclose()" class="nav_links">
+      <a href="#skills">SKILLS</a>
+    </div>
+    <div onclick="menuclose()" class="nav_links">
+      <a href="#gallery">GALLERY</a>
+    </div>
+    <div onclick="menuclose()" class="nav_links">
+      <a href="#faqs">FAQS</a>
+    </div>
+    <div onclick="menuclose()" class="nav_links">
+      <a href="#contact">CONTACT</a>
+    </div>
+  </ul>
+</div>
+
+<!-- Main Header --> 
+<section id="header" class="header">
+  <div class="container">
+    <div class="column-container">
+      <div class="column-content">
+        <div class="hello_mh">
+          <h1>Hello!</h1>
+        </div>
+      </div>
+      <div class="column-content">
+        <div class="right_mh">
+          <h1>I'm</h1>
+          <div id="mh_star" class="star">
+            <span>&#9733;</span>
+          </div>
+          <div class="heidi_mh">
+            <h1>Heidi</h1>
+          </div>
+          <h1>Thoi</h1>
+        </div>
+      </div>
+    </div>      
+  </div>
+</section>
+
+<!-- About Section --> 
+<section id="about">
+  <div class="container">
+    <div class="column-container-about">
+      <div>
+        <div id="about_star" class="star">
+          <span>&#9733;</span>
+        </div>
+        <div><img src="images/LittleMe.JPG" class="aimage" alt="picture_of_me"></div>
+      </div>
+      <div class="about_text">
+        <h2>About</h2>
+        <p>Heidi Thoi was born and raised in San Diego, California. She is currently an undergraduate student at San Diego State University. She is majoring in Art with emphasis in Multimedia and minoring in Business Marketing. She recently began interning at Electronic Printing Solutions as a Graphic Design and Printing Intern. As she is graduating soon, the fields she is most interested in finding a career in are Multimedia, Graphic Design, and Web Design. Her ultimate goal is to contribute to society as a creative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->  
+<section id="skills">
+  <div class="container">
+    <div id="skills_star" class="star">
+      <span>&#9733;</span>
+    </div>
+    <h2>Skills</h2>
+    <div class="technical_section">
+      <div class="technical">Technical</div>
+      <div class="technical-skills">
+        <div class="tskills">Illustrator</div>
+        <div class="tskills">Photoshop</div>
+        <div class="tskills">InDesign</div>
+        <div class="tskills">Lightroom</div>
+        <div class="tskills">Bridge</div>
+        <div class="tskills">Maya</div>
+        <div class="tskills">Figma</div>
+        <div class="tskills">Webflow</div>
+      </div>
+    </div>
+    <div class="personal_section">
+      <div class="personal">Personal</div>
+      <div class="personal-skills">
+        <div class="pskills">Detail Oriented</div>
+        <div class="pskills">Problem Solving</div>
+        <div class="pskills">Time Management</div>
+        <div class="pskills">Team Player</div>
+        <div class="pskills">Versatile in Media</div>
+        <div class="pskills">Strong Work Ethic</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->  
+<section id="gallery">
+  <div class="container">
+    <div class="gallery-column-container">
+      <div class="work1">
+        <div><img src="images/Gallery1D.jpg" class="image" alt="work_1"/></div>
+        <div><img src="images/Gallery2D.jpg" class="image" alt="work_2"/></div>
+        <div><img src="images/Gallery3D.jpg" class="image" alt="work_3"/></div>
+        <div><img src="images/Gallery4D.jpg" class="image" alt="work_4"/></div>
+      </div>
+      <div class="work2">
+        <h2>Gallery</h2>
+        <div id="gallery_star" class="star">
+          <span>&#9733;</span>
+        </div>
+        <div><img src="images/Gallery5D.jpg" class="image" alt="work_5"/></div>
+        <div><img src="images/Gallery6D.jpg" class="image" alt="work_6"/></div>
+        <div><img src="images/Gallery7D.jpg" class="image" alt="work_7"/></div>
+        <div><img src="images/Gallery8D.jpg" class="image" alt="work_8"/></div>
+      </div>
+    </div>
+</section>
+
+<!-- Lightbox Container -->
+<div class="lightbox-container">
+  <span class="close-light">&times;</span>
+  <img src="" alt="" class="lightbox-content">
+</div>
+
+<!-- FAQs Section -->  
+<section id="faqs">
+  <div class="container">
+    <h2>FAQs</h2>
+    <div class="faqs">
+      <div class="faq">
+        <h3>When will you be graduating from SDSU?</h3>
+        <p>I will be graduating from SDSU this semester, Spring 2024.</p>
+      </div>
+      <div id="faqs_star" class="star">
+        <span>&#9733;</span>
+      </div>
+    </div>
+    <div class="faqs">
+      <div class="faq">
+        <h3>What do you have planned for after graduation?</h3>
+        <p>After graduation, I plan on going on a graduation trip with my friends. Once we come back, I hope to find a full time job in either a design and/or marketing related field.</p>
+      </div>
+      <div id="faqs_star" class="star">
+        <span>&#9733;</span>
+      </div>
+    </div>
+    <div class="faqs">
+      <div class="faq">
+        <h3>What was your favorite class you took at SDSU?</h3>
+        <p>My favorite class that I took at SDSU was Art 313: Screen Printing Studio. It was a new experience for me but I felt comfortable learning due to the good environment I was in as one of my favorite professors, Scott Wyss, was teaching and a few of my friends were present. It was just a very creative and fun experience.</p>
+      </div>
+      <div id="faqs_star" class="star">
+        <span>&#9733;</span>
+      </div>
+    </div>
+    <div class="faqs">
+      <div class="faq">
+        <h3>What work are you most proud producing at SDSU?</h3>
+        <p>I would like to say I am proud of all the work I produced at SDSU, even if I feel that some of them do need a bit of refining. However, I think my work over time shows my progress and improvement and I think that is what is most important.</p>
+      </div>
+      <div id="faqs_star" class="star">
+        <span>&#9733;</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->  
+<section id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <form>
+      <div class="six_columns">
+        <input id="name" name="name" type="name" placeholder="Full Name*">
+      </div>
+      <div class="six_columns">
+        <input id="email" name="email" type="email" placeholder="Email Address*">
+      </div>
+      <div>
+        <textarea id="message" name="message" type="message" placeholder="Message..."></textarea>
+      </div>
+      <div id="contact_star" class="star">
+        <span>&#9733;</span>
+      </div>
+      <input class="button-primary" type="submit" value="SUBMIT">
+    </form>
+  </div>
+</section>
+
+<!-- Footer Section -->  
+<footer>
+  <div class="container">
+    <div class="footer">
+      <p><a target="_blank" href="https://drive.google.com/file/d/14lGgTKJdFrj6_I_xZv9Mk0PIELoWv0Yx/view" class="footer-links">RESUME</a></p>
+      <a href="#main-nav" class="footer-links">
+        <div class="copyright">
+          <p>© HEIDI THOI</p>
+          <div class="footer_star">
+            <span>&#9734;</span>
+          </div>
+        </div>
+      </a>
+        <p><a target="_blank" href="https://www.linkedin.com/in/heidi-thoi/" class="footer-links">LINKEDIN</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
