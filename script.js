@@ -69,6 +69,20 @@ filterButtons.forEach(btn => {
     });
   });
 });
+// Fitler Examples
+const classButtons = document.querySelectorAll('.filter-btn');
+const studentExamples = document.querySelectorAll('.example');
+classButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    classButtons.forEach(b => b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+    const filter = btn.dataset.filter;
+    studentExamples.forEach(card => {
+      const match = filter === 'all' || card.dataset.cat === filter;
+      card.style.display = match ? '' : 'none';
+    });
+  });
+});
 // Toggle Student Examples
 let example = document.querySelectorAll(".example-card");
 example.forEach(example => {
