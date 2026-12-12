@@ -81,6 +81,7 @@ h3 {
   text-transform: lowercase;
   margin: 0;
   line-height: 1;
+  text-wrap: balance;
 }
 
 p {
@@ -662,15 +663,13 @@ header {
     left: 2em;
 }
 .lightbox-prev:before {
-    content: "←";
-    margin-top: -4px;
-}
+    content: "◀";
+  }
 .lightbox-next {
     right: 2em;
 }
 .lightbox-next:before {
-    content: "→";
-    margin-top: -4px;
+    content: "▶";
 }
 .lightbox-prev:hover,
 .lightbox-next:hover {
