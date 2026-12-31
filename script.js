@@ -1,3 +1,7 @@
+// Copyright Year
+let year = new Date().getFullYear();
+document.getElementById("copyright").innerHTML = year;
+
 // Light Dark Change
 var checkbox = document.querySelector('input[name=theme]');
 let time = new Date().getHours();

@@ -16,7 +16,7 @@
 </head>
 <body>
 <label for="theme" class="light-dark-toggle">
-  <input class="light-dark-button" type="checkbox" id="theme" name="theme">
+  <input class="light-dark-btn" type="checkbox" id="theme" name="theme">
 </label>
 <!-- NAVIGATION -->
 <header id="navbar">
@@ -142,6 +142,26 @@
       <button class="filter-btn" data-filter="Typefaces">Typefaces</button>
     </div>
     <div class="work-grid" id="workGrid" data-aos="fade-right" data-aos-delay="300">
+      <a href="#" class="work-card" data-cat="Websites">
+        <div class="work-preview">
+          <img src="https://placehold.co/1000" alt="" width="100%" loading="lazy" />
+        </div>
+        <div class="work-info">
+          <div class="work-cat">Web</div>
+          <h3 class="work-title">eternoslife.com</h3>
+          <p class="work-year">2026</p>
+        </div>
+      </a>
+      <a href="#" class="work-card" data-cat="Websites">
+        <div class="work-preview">
+          <img src="https://placehold.co/1000" alt="" width="100%" loading="lazy" />
+        </div>
+        <div class="work-info">
+          <div class="work-cat">Web</div>
+          <h3 class="work-title">mbacherart.com</h3>
+          <p class="work-year">2025</p>
+        </div>
+      </a>
       <a href="portfolio/regular.html" class="work-card" data-cat="Typefaces">
         <div class="work-preview">
           <img src="images/regular-typeface-preview.jpg" alt="Regular Typeface" width="100%" loading="lazy" />
@@ -149,6 +169,16 @@
         <div class="work-info">
           <div class="work-cat">Typefaces</div>
           <h3 class="work-title">Regular</h3>
+          <p class="work-year">2023</p>
+        </div>
+      </a>
+      <a href="#" class="work-card" data-cat="Branding">
+        <div class="work-preview">
+          <img src="https://placehold.co/1000" alt="" width="100%" loading="lazy" />
+        </div>
+        <div class="work-info">
+          <div class="work-cat">Branding</div>
+          <h3 class="work-title">Coverage Guru</h3>
           <p class="work-year">2023</p>
         </div>
       </a>
@@ -199,16 +229,6 @@
         <div class="work-info">
           <div class="work-cat">Web</div>
           <h3 class="work-title">jamachapetvets.com</h3>
-          <p class="work-year">2021</p>
-        </div>
-      </a>
-      <a href="#" class="work-card" data-cat="Branding">
-        <div class="work-preview">
-          <img src="https://placehold.co/1000" alt="" width="100%" loading="lazy" />
-        </div>
-        <div class="work-info">
-          <div class="work-cat">Branding</div>
-          <h3 class="work-title">Jamacha Pet Vets</h3>
           <p class="work-year">2021</p>
         </div>
       </a>
@@ -338,7 +358,7 @@
   <div class="container">
     <div class="footer">
       <div class="footer-row">
-        <p>Copywrite © 2026, All Rights Reserved to all copywrite holders</p>
+        <p>Copywrite © <span id="copyright"></span>, All Rights Reserved to all copywrite holders</p>
       </div>
       <div class="footer-row">
         <a href="index.html">Home</a>
